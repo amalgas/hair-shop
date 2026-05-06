@@ -1,0 +1,6 @@
+-Everything my store will sell: Wigs,Hair care products, hair Tool(e.g brushes)
+-The main customers are people looking to buy hair extentions at an affordable price
+-The website should be user friendly and accept online payments+ an option to join the store (online) newsletter 
+
+Notes:
+-Used the following article to troubleshoot npm command: https://www.geeksforgeeks.org/node-js/how-to-resolve-npm-command-not-found-error-in-node-js/
